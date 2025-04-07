@@ -80,7 +80,7 @@ Además de cubrir los requerimientos mínimos, el HMI fue enriquecido con:
 - Distribución visual armónica y organizada de todos los elementos en la pantalla.
 
 Este diseño busca no solo cumplir con la lógica del sistema, sino también ofrecer una interfaz clara, profesional y fácilmente comprensible para el usuario.
-}
+
 
 ### OpenPLC:
 
