@@ -1,25 +1,25 @@
-### Integrantes
+## Integrantes
 1. Luisa Niño     0000242467
 2. David Galeano    0000243193
 
 ***
-## Aportes
+### Aportes
 * Luisa Niño: OpenPLC (primario)/Codesys (secundario)/Maquetado
 * David Galeano: Codesys (primario)/OpenPLC (secundario)/Maquetado
 
 ***
-### Introduccion:
+## Introduccion:
 ***
-### Objetivos:
+## Objetivos:
 * Crear un sistema de detección automático de nivel de fluido general, no dependiente de ser basado en agua.
 * Escribir en código de Codesys un sistema HMI para la simulación y visualización de este sistema.
 * Crear un sistema físico que permita la realización de lo anterior.
 * Aumentar el conocimiento acerca del tema que es sistemas automáticos de control.
 
 ***
-### Requisitos/Materiales:
+## Requisitos/Materiales:
 
-## Requisitos:
+### Requisitos:
 
 * Implementación de interfaz hombre-máquina en Codesys
 * Automatización del proceso mediante PLC, sensores y LEDs como indicadores.
@@ -28,7 +28,7 @@
 * Escritura de esta Wiki como texto guia.
 * Producción de un video explicativo del sistema automatizado.
 
-## Materiales:
+### Materiales:
 
 * Jumpers (macho/macho, macho/hembra)
 * Arduino Uno
@@ -39,9 +39,9 @@
 * Computador (capaz de correr OpenPLC, Codesys y conectarse al Arduino)
 
 ***
-### Procedimiento:
-## Funcionamiento:
+## Procedimiento:
+### Funcionamiento:
 ***
-### Prototipado:
+## Prototipado:
 ***
-### Análisis y conclusiones:
+## Análisis y conclusiones:
