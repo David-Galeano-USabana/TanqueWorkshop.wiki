@@ -81,6 +81,8 @@ Esto lleva a un "pinout":
 * Sensor bajo, medio, alto = %IX0.0-%IX0.2
 * LED indicador lleno, normal, bajo, vacío, error = %QX0.0-%QX0.4
 
+![WhatsApp Image 2025-04-06 at 22 59 10_2b4fd40a](https://github.com/user-attachments/assets/6b19b789-15ea-4c4c-8d5f-d22e9ae0c2ba)
+
 ### Físico:
 
 En el lado del funcionamiento físico en sí, se mantiene el uso extra del pin digital 6 del UNO para funciones de salida, por lo que todos los pines 6, 7, 8, 12, 13 están cableados y funcionan como las salidas de los LEDs, mientras que los pines 2, 3, 4 están funcionando como las entradas recibiendo la información de los sensores infrarojos (los cuales están calibrados a la máxima distancia posible: 2-3 cm). La corriente al circuito está siendo recibida enteramente por el puerto USB-B del UNO al computador, mientras que el voltaje de lo que no está conectado directamente al Arduino UNO esta siendo dado por este mismo a uno de los rieles de la protoboard usada en el montaje.
