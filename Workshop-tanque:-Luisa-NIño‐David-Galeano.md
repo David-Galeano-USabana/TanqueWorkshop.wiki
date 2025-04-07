@@ -69,7 +69,7 @@ Por otro lado, específicamente se usarán otras variables de simulación nada m
 ![image](https://github.com/user-attachments/assets/f07fb64a-9131-4dbc-a149-6ea1dd5db9b4)
 ![image](https://github.com/user-attachments/assets/5fcbdc3c-eee6-415d-ba46-4982545426be)
 
-### OpenPLC
+### OpenPLC:
 
 Desde el lado del OpenPLC, se hace una modificación previa al reemplazar el pin 6 de inputs digitales a outputs digitales desde el menu previo a la exportación para aumentar el máximo de salidas a las 5 requeridas, disminuyendo las entradas máximas a 4, 1 por encima de los 3 requeridos. En cuanto a la programación en sí, las mayores diferencias son:
 
