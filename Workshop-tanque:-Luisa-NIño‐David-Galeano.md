@@ -97,8 +97,42 @@ Todo esto se guarda en una caja oscura para mantener la mayor cantidad de luz fu
 ![WhatsApp Image 2025-04-06 at 22 30 02_5f3c825a](https://github.com/user-attachments/assets/ab2c34b5-7147-424b-9f26-06f9386dae0e)
 ![WhatsApp Image 2025-04-06 at 22 30 24_07389652](https://github.com/user-attachments/assets/ff31337c-b825-4083-bb1f-2d66cbe13bc1)
 
-
 ***
 ## Prototipado:
+
+En esta etapa del proyecto nos centramos principalmente en la construcción física del prototipo, enfrentando varios desafíos relacionados con la **conexión de componentes** y la **estabilidad del montaje**.
+
+## Problemas de conexión
+
+Durante el maquetado inicial, utilizamos una protoboard convencional con cables jumper, pero nos encontramos con múltiples inconvenientes:
+
+- Los **jumpers se desconectaban fácilmente**, causando interrupciones en el circuito.
+- Algunos cables **no encajaban bien en los pines del Arduino Uno**.
+- La **inestabilidad general del cableado** dificultaba las pruebas continuas y generaba errores de lectura o funcionamiento intermitente.
+
+## Solución improvisada
+
+Ante la **falta de jumpers macho-macho**, adoptamos una solución creativa para mejorar la estabilidad de las conexiones:
+
+- Utilizamos **cable de cobre de un cable UTP** (de red) para hacer conexiones más rígidas y adaptables.
+- Estos cables se conectaban desde la **protoboard a puertos hembra** de jumpers macho-hembra.
+- El **extremo macho del jumper** se conectaba al Arduino.
+
+![image](https://github.com/user-attachments/assets/bbf81877-0835-46fe-b25f-527929227fae)
+
+Este sistema no ofreció una estabilidad del 100%, pero fue una mejora considerable en comparación con las conexiones iniciales, permitiéndonos continuar con el desarrollo.
+
+## Diseño físico del prototipo
+
+Para mejorar la precisión de los sensores y simular de manera más realista un entorno controlado, implementamos las siguientes estrategias:
+
+- Construimos una **"caja negra"** con materiales opacos para aislar los sensores de la **interferencia de la luz solar directa**.
+- Incorporamos una **tapita deslizante o móvil** que simula el comportamiento del nivel del tanque. A medida que esta tapa sube:
+  - Permite el paso de luz de forma controlada.
+  - Activa secuencialmente los sensores colocados a distintas alturas.
+
+Este diseño permite recrear el efecto de un líquido subiendo dentro del tanque, activando los sensores de nivel en función de su posición.
+
+
 ***
 ## Análisis y conclusiones:
