@@ -124,6 +124,8 @@ Este sistema no ofreció una estabilidad del 100%, pero fue una mejora considera
 
 ## Diseño físico del prototipo
 
+![Imagen de WhatsApp 2025-04-06 a las 22 28 10_702c617b](https://github.com/user-attachments/assets/fc027dd2-e2b3-43fc-877c-8e9fb9761bdf)
+
 Para mejorar la precisión de los sensores y simular de manera más realista un entorno controlado, implementamos las siguientes estrategias:
 
 - Construimos una **"caja negra"** con materiales opacos para aislar los sensores de la **interferencia de la luz solar directa**.
@@ -136,3 +138,28 @@ Este diseño permite recrear el efecto de un líquido subiendo dentro del tanque
 
 ***
 ## Análisis y conclusiones:
+
+Durante el desarrollo del proyecto, se abordaron múltiples dimensiones del proceso de automatización industrial, desde la simulación hasta la implementación física. A continuación, se presentan los principales análisis y reflexiones:
+
+### Aspectos positivos
+
+- **La lógica Ladder**, desarrollada tanto en CODESYS como en OPENPLC, demostró ser eficaz para interpretar correctamente los niveles del tanque y activar las salidas esperadas.
+- La **interfaz HMI en CODESYS** permitió visualizar el estado del sistema en tiempo real y facilitó las pruebas de lógica.
+- A pesar de las limitaciones físicas y de materiales, se logró un **montaje funcional** y representativo de un sistema de monitoreo automatizado.
+- La **caja oscura** y la **tapa móvil** fueron soluciones efectivas para simular con precisión el comportamiento de un tanque real con sensores ópticos.
+
+### Desafíos enfrentados
+
+- El **montaje físico fue la parte más desafiante**, especialmente debido a la inestabilidad del cableado y la falta de jumpers adecuados.
+- La **calibración de sensores IR** fue delicada, ya que su comportamiento varía con la luz ambiente y con pequeñas obstrucciones.
+- Fue necesario **negar señales**, tanto por lógica como por el comportamiento físico de los sensores (que activan en LOW), lo cual introdujo cierta complejidad adicional.
+
+### Aprendizajes clave
+
+- La experiencia resaltó la importancia de una buena **planificación de hardware** y selección de materiales adecuados para evitar fallos en la fase de pruebas.
+- Aprendimos cómo **traducir una simulación virtual a un sistema físico**, y cómo los errores que no se ven en software pueden emerger claramente en el prototipo.
+- Se profundizó en el uso práctico de plataformas como **CODESYS** y **OPENPLC**, integrando conceptos vistos teóricamente en clase.
+
+### Conclusión general
+
+Este proyecto nos permitió acercarnos de forma práctica al mundo de la automatización industrial, entendiendo no solo cómo diseñar un sistema funcional, sino también cómo adaptarse ante fallos inesperados. A pesar de las limitaciones materiales, se logró un sistema operativo, documentado y replicable. Además, se cumplió con el objetivo de crear una solución que no dependiera exclusivamente del agua, sino que respondiera a cualquier tipo de líquido o elemento que active el sensor, lo que mejora su versatilidad.
