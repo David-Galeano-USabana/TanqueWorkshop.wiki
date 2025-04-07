@@ -71,9 +71,28 @@ Por otro lado, específicamente se usarán otras variables de simulación nada m
 
 ### OpenPLC
 
+Desde el lado del OpenPLC, se hace una modificación previa al reemplazar el pin 6 de inputs digitales a outputs digitales desde el menu previo a la exportación para aumentar el máximo de salidas a las 5 requeridas, disminuyendo las entradas máximas a 4, 1 por encima de los 3 requeridos. En cuanto a la programación en sí, las mayores diferencias son:
+
+1. Se remueven las entradas negadas al no ser necesarios para el modelo físico en sí.
+2. Las entradas son negadas en todo caso, esto es debido al funcionamiento de los sensores escogidos (enviando pulso bajo en activación)
+
+Esto lleva a un "pinout":
+
+* Sensor bajo, medio, alto = %IX0.0-%IX0.2
+* LED indicador lleno, normal, bajo, vacío, error = %QX0.0-%QX0.4
+
+### Físico:
+
+En el lado del funcionamiento físico en sí, se mantiene el uso extra del pin digital 6 del UNO para funciones de salida, por lo que todos los pines 6, 7, 8, 12, 13 están cableados y funcionan como las salidas de los LEDs, mientras que los pines 2, 3, 4 están funcionando como las entradas recibiendo la información de los sensores infrarojos (los cuales están calibrados a la máxima distancia posible: 2-3 cm). La corriente al circuito está siendo recibida enteramente por el puerto USB-B del UNO al computador, mientras que el voltaje de lo que no está conectado directamente al Arduino UNO esta siendo dado por este mismo a uno de los rieles de la protoboard usada en el montaje.
+
+![WhatsApp Image 2025-04-06 at 21 43 24_c64f53ea](https://github.com/user-attachments/assets/2acc3679-c33a-42a0-b8e9-aa64e53b1797)
+
+Todo esto se guarda en una caja oscura para mantener la mayor cantidad de luz fuera del rango de detección de los sensores.
+
+![WhatsApp Image 2025-04-06 at 22 30 02_5f3c825a](https://github.com/user-attachments/assets/ab2c34b5-7147-424b-9f26-06f9386dae0e)
+![WhatsApp Image 2025-04-06 at 22 30 24_07389652](https://github.com/user-attachments/assets/ff31337c-b825-4083-bb1f-2d66cbe13bc1)
 
 
-### Funcionamiento:
 ***
 ## Prototipado:
 ***
