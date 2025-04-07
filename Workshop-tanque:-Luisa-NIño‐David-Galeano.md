@@ -9,6 +9,9 @@
 
 ***
 ## Introduccion:
+La automatización industrial permite supervisar y controlar procesos en tiempo real. En este proyecto se desarrolla una solución para monitorear el nivel de un tanque químico mediante una interfaz HMI en CODESYS y validación con OPENPLC.
+El objetivo es garantizar el control eficiente del llenado del tanque, con alertas de seguridad en niveles críticos, integrando lógica Ladder, sensores y actuadores.
+
 ***
 ## Objetivos:
 * Crear un sistema de detección automático de nivel de fluido general, no dependiente de ser basado en agua.
