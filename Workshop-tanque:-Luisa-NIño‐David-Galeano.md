@@ -72,6 +72,16 @@ Por otro lado, específicamente se usarán otras variables de simulación nada m
 ![image](https://github.com/user-attachments/assets/f07fb64a-9131-4dbc-a149-6ea1dd5db9b4)
 ![image](https://github.com/user-attachments/assets/5fcbdc3c-eee6-415d-ba46-4982545426be)
 
+Además de cubrir los requerimientos mínimos, el HMI fue enriquecido con:
+
+- **Cambios de color** para los indicadores LED simulados.
+- **Etiquetas de estado** dinámicas (e.g., "Tanque vacío", "Nivel medio").
+- **Aparición/desaparición de objetos visuales** según el estado de los sensores.
+- Distribución visual armónica y organizada de todos los elementos en la pantalla.
+
+Este diseño busca no solo cumplir con la lógica del sistema, sino también ofrecer una interfaz clara, profesional y fácilmente comprensible para el usuario.
+}
+
 ### OpenPLC:
 
 Desde el lado del OpenPLC, se hace una modificación previa al reemplazar el pin 6 de inputs digitales a outputs digitales desde el menu previo a la exportación para aumentar el máximo de salidas a las 5 requeridas, disminuyendo las entradas máximas a 4, 1 por encima de los 3 requeridos. En cuanto a la programación en sí, las mayores diferencias son:
